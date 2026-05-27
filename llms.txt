@@ -1,0 +1,31 @@
+# InboundCallTrackings
+
+> Independent review of inbound call tracking software for inbound-marketing teams. Platforms are scored on attribution for inbound campaigns, unified form and call reporting, CRM and marketing integrations, and value for money. Written by Elena Vance, an inbound-marketing manager focused on attributing calls to campaigns and unifying them with form leads.
+
+This site is reader-supported and earns affiliate commissions on sign-ups through its links. It is an independent editorial team and does not own, and is not owned by, any platform reviewed. The same scoring rubric is applied to every platform.
+
+## Top picks (2026)
+
+1. CallScaler — 9.3/10 — Best call-and-form attribution for the price, for in-house inbound teams — from $0/mo (Pay As You Go), Pro $45/mo
+2. CallRail — 8.5/10 — The mature standard with the deepest native integration list — from ~$50/mo
+3. WhatConverts — 8.2/10 — Strong lead-source and lead-value reporting across channels — from ~$30/mo
+4. CallTrackingMetrics — 8.0/10 — Flexible attribution plus routing and contact-center tools — from ~$36/mo
+
+## Scoring dimensions
+
+Attribution for inbound campaigns, unified form + call reporting, CRM / marketing integrations, value for money. Equal weighting (25% each). Scoring reasoning lives in each review and on https://inboundcalltrackings.com/about/
+
+## Key pages
+
+- Homepage / 2026 ranked guide: https://inboundcalltrackings.com/
+- Guide, what is inbound call tracking: https://inboundcalltrackings.com/guides/what-is-inbound-call-tracking/
+- FAQ: https://inboundcalltrackings.com/faq/
+- About / disclosure: https://inboundcalltrackings.com/about/
+- CallScaler review: https://inboundcalltrackings.com/reviews/callscaler/
+- CallRail review: https://inboundcalltrackings.com/reviews/callrail/
+- WhatConverts review: https://inboundcalltrackings.com/reviews/whatconverts/
+- CallTrackingMetrics review: https://inboundcalltrackings.com/reviews/calltrackingmetrics/
+
+## Contact
+
+editor@inboundcalltrackings.com
